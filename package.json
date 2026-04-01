@@ -1,0 +1,42 @@
+{
+  "name": "framework7_vue_base",
+  "private": true,
+  "version": "1.0.0",
+  "description": "framework7_vue_base",
+  "repository": "",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "cross-env NODE_ENV=development vite --open",
+    "build": "cross-env NODE_ENV=production vite build",
+    "postinstall": "cpy --flat ./node_modules/framework7-icons/fonts/*.* ./src/fonts/ && cpy --flat ./node_modules/material-icons/iconfont/*.* ./src/fonts/"
+  },
+  "browserslist": [
+    "IOS >= 15",
+    "Safari >= 15",
+    "last 5 Chrome versions",
+    "last 5 Firefox versions"
+  ],
+  "dependencies": {
+    "dom7": "^4.0.6",
+    "framework7": "^9.0.3",
+    "framework7-icons": "^5.0.5",
+    "framework7-vue": "^9.0.3",
+    "ky": "^1.14.3",
+    "material-icons": "^1.13.14",
+    "skeleton-elements": "^4.0.1",
+    "swiper": "^12.1.3",
+    "vue": "^3.5.31"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.5",
+    "@vue/compiler-sfc": "^3.5.31",
+    "cpy-cli": "^7.0.0",
+    "cross-env": "^10.1.0",
+    "postcss-preset-env": "^11.2.0",
+    "sass": "^1.98.0",
+    "unplugin-auto-import": "^21.0.0",
+    "unplugin-vue-components": "^32.0.0",
+    "vite": "^8.0.3"
+  }
+}

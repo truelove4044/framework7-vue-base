@@ -1,0 +1,18 @@
+{
+  "cwd": "E:\\project\\framework7_vue_base_base",
+  "type": [
+    "web"
+  ],
+  "name": "framework7_vue_base",
+  "framework": "vue",
+  "template": "blank",
+  "cssPreProcessor": "scss",
+  "bundler": "vite",
+  "theming": {
+    "customColor": false,
+    "color": "#007aff",
+    "darkMode": false,
+    "iconFonts": true
+  },
+  "customBuild": false
+}
