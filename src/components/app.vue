@@ -4,11 +4,8 @@
   </f7-app>
 </template>
 <script>
-  import { ref, onMounted } from 'vue'
-  import { f7, f7ready } from 'framework7-vue'
-
-  import routes from '../js/routes.js'
-  import store from '../js/store'
+  import routes from '@/js/routes.js'
+  import store from '@/js/store'
 
   export default {
     setup() {

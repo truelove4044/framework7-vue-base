@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(C:/Users/Nick/AppData/Local/Programs/Python/Python312/python.exe -m pip install PyPDF2)",
+      "Bash(C:/Users/Nick/AppData/Local/Programs/Python/Python312/python.exe:*)"
+    ]
+  }
+}

@@ -11,11 +11,11 @@ import Framework7Vue, { registerComponents } from 'framework7-vue/bundle';
 import 'framework7/css/bundle';
 
 // 匯入圖示與應用程式自訂樣式
-import '../css/icons.css';
-import '../css/app.scss';
+import '@/css/icons.css';
+import '@/css/app.scss';
 
 // 匯入 App 元件
-import App from '../components/app.vue';
+import App from '@/components/app.vue';
 
 // 初始化 Framework7-Vue 外掛
 Framework7.use(Framework7Vue);

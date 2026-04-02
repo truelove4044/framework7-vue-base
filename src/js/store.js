@@ -1,5 +1,5 @@
 import { createStore } from 'framework7/lite'
-import { setTokenGetter, setUnauthorizedHandler } from '../services/api'
+import { setTokenGetter, setUnauthorizedHandler } from '@/services/api'
 
 const store = createStore({
   state: {

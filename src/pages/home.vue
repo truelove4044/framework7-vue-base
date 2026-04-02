@@ -18,14 +18,16 @@
 </template>
 
 <script setup>
-import { showAlert, showConfirm } from '../js/dialog'
+  import { useDialog } from '@/composables/useDialog'
 
-const openAlert = async () => {
-  await showAlert('這是一個 Alert 範例')
-}
+  const { showAlert, showConfirm } = useDialog()
 
-const openConfirm = async () => {
-  const confirmed = await showConfirm('是否要繼續執行？')
-  await showAlert(confirmed ? '你按了確認' : '你按了取消')
-}
+  const openAlert = async () => {
+    await showAlert('這是一個 Alert 範例')
+  }
+
+  const openConfirm = async () => {
+    const confirmed = await showConfirm('是否要繼續執行？')
+    await showAlert(confirmed ? '你按了確認' : '你按了取消')
+  }
 </script>

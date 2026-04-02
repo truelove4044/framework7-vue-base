@@ -1,5 +1,5 @@
 
-import HomePage from '../pages/home.vue';
+import HomePage from '@/pages/home.vue';
 
 var routes = [
   {
